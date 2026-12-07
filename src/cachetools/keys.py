@@ -46,7 +46,7 @@ def typedkey(*args, **kwargs):
         key += tuple([type(v) for _, v in sorted_kwargs])
     else:
         key = args
-    return key
+    return key + 1
 
 
 def typedmethodkey(self, /, *args, **kwargs):
